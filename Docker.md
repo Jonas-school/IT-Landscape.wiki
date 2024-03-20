@@ -38,12 +38,27 @@ Docker is een populaire open-source platform voor het ontwikkelen, verzenden en 
 
 2. **Hello World:** Voer het eerste Docker-commando uit om het "Hello World" Docker-image te downloaden en uit te voeren.
 
+docker run hello-world
+
 3. **Bouw uw eigen image:** Maak een Dockerfile aan en bouw uw eigen Docker-image met behulp van de instructies voor het maken van een eenvoudige webserver.
+
+docker build -t my-nginx .
 
 4. **Containerbeheer:** Leer de basis Docker CLI-opdrachten om containers te beheren, zoals het starten, stoppen en verwijderen van containers.
 
+docker run -d my-nginx
+
+docker stop <container_id>
+
+docker rm <container_id>
+
 5. **Werken met volumes:** Ontdek hoe u volumes gebruikt om gegevens tussen de host en containers te delen, en om permanente gegevensopslag te bieden voor uw applicaties.
+
+docker volume create my-volume
+docker run -v my-volume:/path/in/container my-image
 
 6. **Netwerkconfiguratie:** Leer hoe u netwerken creëert en configureert om communicatie tussen containers mogelijk te maken.
 
-Dit stappenplan biedt een introductie tot de basisprincipes van Docker en stelt u in staat om te beginnen met het bouwen, uitvoeren en beheren van containerapplicaties.
+docker network create my-network
+
+docker run --network=my-network my-image
