@@ -4,13 +4,13 @@ Docker is een populaire open-source platform voor het ontwikkelen, verzenden en 
 
 ## Voordelen van Docker
 
-- **Portabiliteit:** Containers kunnen worden uitgevoerd op elk systeem dat Docker ondersteunt, ongeacht de configuratie, wat zorgt voor consistentie in verschillende ontwikkelings- en implementatieomgevingen.
+- **Portable:** Containers kunnen gemakkelijk worden verplaatst tussen verschillende omgevingen, van ontwikkeling tot productie, zonder dat er wijzigingen nodig zijn.
 
-- **Schaalbaarheid:** Docker maakt het eenvoudig om applicaties te schalen, of het nu gaat om het opschalen naar meerdere servers of het verticaal schalen van individuele containers.
+- **Lightweight:** Containers bevatten enkel de dependencies die ze nodig hebben. Op die manier (in tegenstelling tot een VM) kan je container images gemakkelijk verdelen.
 
-- **Isolatie:** Containers bieden een geïsoleerde omgeving voor het uitvoeren van applicaties, waardoor conflicten tussen verschillende applicaties en hun afhankelijkheden worden voorkomen.
+- **Isolatie:** Elke container biedt een geïsoleerde omgeving voor het uitvoeren van applicaties, wat de consistentie en betrouwbaarheid van de applicatie verhoogt.
 
-- **Efficiëntie:** Door het delen van systeembronnen tussen containers en het minimaliseren van overhead, zijn Docker-containers efficiënter dan traditionele virtuele machines.
+- **Efficiëntie:** Containers delen de onderliggende [kernel](https://nl.wikipedia.org/wiki/Kernel), waardoor ze lichtgewicht en efficiënter zijn dan traditionele virtuele machines.
 
 ## Belangrijkste concepten
 
@@ -32,6 +32,18 @@ Docker is een populaire open-source platform voor het ontwikkelen, verzenden en 
 
 4. **Orkestratie:** Voor complexe toepassingen kan Docker worden geïntegreerd met containerorkestratieplatforms zoals Kubernetes, waardoor automatische schaalbaarheid, fouttolerantie en serviceontdekking mogelijk worden gemaakt.
 
-## Conclusie
+## Stappenplan Docker 101 Tutorial
 
-Docker biedt een krachtige en flexibele manier om applicaties te ontwikkelen, te testen en te implementeren in gecontaineriseerde omgevingen. Door zijn eenvoud in gebruik, portabiliteit en schaalbaarheid heeft Docker de manier waarop ontwikkelaars software bouwen en implementeren aanzienlijk vereenvoudigd.
+1. **Installatie:** Installeer Docker op uw besturingssysteem volgens de documentatie van Docker.
+
+2. **Hello World:** Voer het eerste Docker-commando uit om het "Hello World" Docker-image te downloaden en uit te voeren.
+
+3. **Bouw uw eigen image:** Maak een Dockerfile aan en bouw uw eigen Docker-image met behulp van de instructies voor het maken van een eenvoudige webserver.
+
+4. **Containerbeheer:** Leer de basis Docker CLI-opdrachten om containers te beheren, zoals het starten, stoppen en verwijderen van containers.
+
+5. **Werken met volumes:** Ontdek hoe u volumes gebruikt om gegevens tussen de host en containers te delen, en om permanente gegevensopslag te bieden voor uw applicaties.
+
+6. **Netwerkconfiguratie:** Leer hoe u netwerken creëert en configureert om communicatie tussen containers mogelijk te maken.
+
+Dit stappenplan biedt een introductie tot de basisprincipes van Docker en stelt u in staat om te beginnen met het bouwen, uitvoeren en beheren van containerapplicaties.
