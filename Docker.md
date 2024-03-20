@@ -32,7 +32,7 @@ Docker is een populaire open-source platform voor het ontwikkelen, verzenden en 
 
 4. **Orkestratie:** Voor complexe toepassingen kan Docker worden geïntegreerd met containerorkestratieplatforms zoals Kubernetes, waardoor automatische schaalbaarheid, fouttolerantie en serviceontdekking mogelijk worden gemaakt.
 
-## Stappenplan Docker 101 Tutorial
+## [Stappenplan Docker 101 Tutorial](https://www.docker.com/101-tutorial/)
 
 1. **Installatie:** Installeer Docker op uw besturingssysteem volgens de documentatie van Docker.
 
