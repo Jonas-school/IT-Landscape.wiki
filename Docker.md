@@ -22,16 +22,6 @@ Docker is een handig gereedschap waarmee je gemakkelijk apps kunt ontwikkelen, v
 
 - **Efficiëntie:** Containers delen de onderliggende [kernel](https://nl.wikipedia.org/wiki/Kernel), waardoor ze lichtgewicht en efficiënter zijn dan traditionele virtuele machines.
 
-## Gebruik van Docker
-
-1. **Installatie:** Docker kan worden geïnstalleerd op verschillende besturingssystemen, waaronder Linux, macOS en Windows. Het installatieproces verschilt per platform, maar Docker biedt uitgebreide documentatie voor elke installatiemethode.
-
-2. **Bouwen van images:** Ontwikkelaars kunnen Docker-images bouwen met behulp van Dockerfiles en deze images kunnen vervolgens worden gedeeld via Docker Hub of intern binnen een organisatie.
-
-3. **Uitvoeren van containers:** Met behulp van de Docker CLI kunnen containers worden gemaakt en uitgevoerd op basis van beschikbare Docker-images. Dit stelt ontwikkelaars in staat om applicaties snel en eenvoudig te starten en te beheren.
-
-4. **Orkestratie:** Voor complexe toepassingen kan Docker worden geïntegreerd met containerorkestratieplatforms zoals Kubernetes, waardoor automatische schaalbaarheid, fouttolerantie en serviceontdekking mogelijk worden gemaakt.
-
 ## [Stappenplan Docker 101 Tutorial](https://www.docker.com/101-tutorial/)
 
 1. **Installatie:** Installeer Docker op uw besturingssysteem volgens de documentatie van Docker.
