@@ -2,6 +2,16 @@
 
 Docker is een handig gereedschap waarmee je gemakkelijk apps kunt ontwikkelen, verzenden en laten draaien. Het gebruikt containers, waarin je alle dingen die je app nodig heeft in steekt. Het beste deel is dat deze containers overal kunnen werken.
 
+## Belangrijke dingen om te onthouden:
+
+- Images: Hier mee kan je containers maakt. Ze bevatten alles wat je app nodig heeft om te draaien.
+
+- Containers: Dit zijn de draaiende versies van die images. Alles wat je app nodig heeft zit hierin.
+
+- Docker Hub: Hier kan je je images vinden en delen met anderen.
+
+
+
 ## Voordelen van Docker
 
 - **Portable:** Containers kunnen gemakkelijk worden verplaatst tussen verschillende omgevingen, van ontwikkeling tot productie, zonder dat er wijzigingen nodig zijn.
