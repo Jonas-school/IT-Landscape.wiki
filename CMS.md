@@ -1,1 +1,3 @@
 # CMS
+
+Conectie met databank
