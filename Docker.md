@@ -4,11 +4,11 @@ Docker is een handig gereedschap waarmee je gemakkelijk apps kunt ontwikkelen, v
 
 ## Belangrijke dingen om te onthouden:
 
-- Images: Hier mee kan je containers maakt. Ze bevatten alles wat je app nodig heeft om te draaien.
+- **Images**: Hier mee kan je containers maakt. Ze bevatten alles wat je app nodig heeft om te draaien.
 
-- Containers: Dit zijn de draaiende versies van die images. Alles wat je app nodig heeft zit hierin.
+- **Containers**: Dit zijn de draaiende versies van die images. Alles wat je app nodig heeft zit hierin.
 
-- Docker Hub: Hier kan je je images vinden en delen met anderen.
+- **Docker Hub**: Hier kan je je images vinden en delen met anderen.
 
 
 
@@ -21,16 +21,6 @@ Docker is een handig gereedschap waarmee je gemakkelijk apps kunt ontwikkelen, v
 - **Isolatie:** Elke container biedt een geïsoleerde omgeving voor het uitvoeren van applicaties, wat de consistentie en betrouwbaarheid van de applicatie verhoogt.
 
 - **Efficiëntie:** Containers delen de onderliggende [kernel](https://nl.wikipedia.org/wiki/Kernel), waardoor ze lichtgewicht en efficiënter zijn dan traditionele virtuele machines.
-
-## Belangrijkste concepten
-
-- **Images:** Docker-images zijn sjablonen waarmee containers kunnen worden gemaakt. Ze bevatten de nodige bestanden en configuratie om een specifieke applicatie of service uit te voeren.
-
-- **Containers:** Een container is een uitvoerbaar exemplaar van een Docker-image. Het bevat alle benodigde code, runtime, bibliotheken en afhankelijkheden om een applicatie in een geïsoleerde omgeving uit te voeren.
-
-- **Dockerfile:** Dit is een tekstbestand waarin de stappen worden beschreven om een Docker-image te bouwen. Het bevat instructies voor het installeren van software, het kopiëren van bestanden en het configureren van de omgeving.
-
-- **Docker Hub:** Dit is een cloudgebaseerd register waar Docker-images kunnen worden gedeeld en hergebruikt door ontwikkelaars over de hele wereld.
 
 ## Gebruik van Docker
 
