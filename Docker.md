@@ -1,6 +1,6 @@
 # Docker
 
-Docker is een populaire open-source platform voor het ontwikkelen, verzenden en uitvoeren van applicaties binnen geïsoleerde containers. Deze containers bundelen software en alle afhankelijkheden in een gestandaardiseerde eenheid, waardoor de toepassing overal consistent kan worden uitgevoerd, ongeacht de omgeving.
+Docker is een handig gereedschap waarmee je gemakkelijk apps kunt ontwikkelen, verzenden en laten draaien. Het gebruikt containers, waarin je alle dingen die je app nodig heeft in steekt. Het beste deel is dat deze containers overal kunnen werken.
 
 ## Voordelen van Docker
 
