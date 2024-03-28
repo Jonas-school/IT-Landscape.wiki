@@ -1,3 +1,3 @@
 # CMS
 
-Conectie met databank
+docker pull drupal
