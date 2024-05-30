@@ -2,7 +2,7 @@
 
 ## stap 1
 
-`docker-compose.yml aangemaakt met daar in.`
+docker-compose.yml aangemaakt met daar in.
 
 `version: '3.8'`
 
@@ -57,6 +57,7 @@
   `wordpress_data:`
 
   `db_data:`
+
 
 ## stap 2
 
