@@ -1,6 +1,10 @@
 # CMS
 
-## stap 1
+## inleiding
+
+
+
+### stap 1 docker-compose.yml
 
 docker-compose.yml aangemaakt met daar in.
 
@@ -58,8 +62,11 @@ docker-compose.yml aangemaakt met daar in.
 
   `db_data:`
 
+Met deze bestand te maken zeggen we welk soort docker we gaan hebben samen met een mysql database.
 
-## stap 2
+Waarmee we verder gaan in stap 2.
+
+### stap 2 docker aanmaken
 
 `docker-compose up -d` 
 
@@ -70,7 +77,7 @@ Je kan checken of het bestaat met:
 
 of in Dockor desktop gaan kijken.
 
-## stap 3
+### stap 3 account maken
 
 1. In de webbrowser ga naar http://localhost:8000.
 
@@ -86,7 +93,7 @@ Search Engine Visibility: Dit vink je alleen aan als je niet wilt dat zoekmachin
 
 4. Klik op "Install WordPress"
 
-## stap 4
+### stap 4 het maken van de cv
 
 1. Met de gegevens dat je hebt gebruikt ga je inloggen http://localhost:8000/wp-login.php. 
 
@@ -98,7 +105,7 @@ Search Engine Visibility: Dit vink je alleen aan als je niet wilt dat zoekmachin
 
 5. Nadat de pagina is gepubliceerd, kun je deze bekijken door op de link **Pagina bekijken** te klikken die verschijnt bovenaan de pagina-editor.
 
-## stap 5: pagina toe aan het navigatiemenu
+### stap 5: pagina toe aan het navigatiemenu
 
 1. In het WordPress-dashboard, ga naar **Weergave** en klik vervolgens op Menus.
 
