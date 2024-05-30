@@ -1,68 +1,53 @@
 # CMS
 
-## inleiding
+## Inleiding
 
+Drupal en WordPress zijn beide populaire content management systemen (CMS) die worden gebruikt om websites te bouwen en te beheren. Ze verschillen echter op verschillende manieren:
 
+- **Gebruiksvriendelijkheid:** WordPress staat bekend om zijn gebruiksvriendelijke interface, terwijl Drupal krachtiger maar complexer is, meer geschikt voor ervaren ontwikkelaars.
+- **Aanpassingsmogelijkheden:** Drupal biedt meer flexibiliteit en aanpassingsmogelijkheden, terwijl WordPress een uitgebreide verzameling van thema's en plug-ins heeft.
+- **Schaalbaarheid:** Drupal is over het algemeen beter schaalbaar, terwijl WordPress meer gericht is op kleinere tot middelgrote websites.
+- **Veiligheid:** Beide platforms zijn over het algemeen veilig, maar Drupal wordt vaak geprezen om zijn beveiligingsmodel.
 
-### stap 1 docker-compose.yml
+Nu gaan we dieper in op het maken van een WordPress-website:
 
-docker-compose.yml aangemaakt met daar in.
+## Het maken van WordPress
 
-`version: '3.8'`
+### Stap 1: docker-compose.yml
 
-`services:`
+Ga naar een directory waar je jouw docker wilt gaan zetten en daar in maken we docker-compose.yml bestand met daar in.
 
-  `wordpress:`
+````
+version: '3.8'
+services:
+  wordpress:
+    image: wordpress:latest
+    container_name: wordpress
+    ports:
+      - "8000:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_USER: exampleuser
+      WORDPRESS_DB_PASSWORD: examplepass
+      WORDPRESS_DB_NAME: exampledb
+    volumes:
+      - wordpress_data:/var/www/html
+  db:
+    image: mysql:5.7
+    container_name: mysql
+    environment:
+      MYSQL_DATABASE: exampledb
+      MYSQL_USER: exampleuser
+      MYSQL_PASSWORD: examplepass
+      MYSQL_ROOT_PASSWORD: rootpass
+    volumes:
+      - db_data:/var/lib/mysql
+volumes:
+  wordpress_data:
+  db_data:
+````
 
-    `image: wordpress:latest`
-
-    `container_name: wordpress`
-
-    `ports:`
-
-      `- "8000:80"`
-
-    `environment:`
-
-      `WORDPRESS_DB_HOST: db`
-
-      `WORDPRESS_DB_USER: exampleuser`
-
-      `WORDPRESS_DB_PASSWORD: examplepass`
-
-      `WORDPRESS_DB_NAME: exampledb`
-
-    `volumes:`
-
-      `- wordpress_data:/var/www/html`
-
-  `db:`
-
-    `image: mysql:5.7`
-
-    `container_name: mysql`
-
-    `environment:`
-
-      `MYSQL_DATABASE: exampledb`
-
-      `MYSQL_USER: exampleuser`
-
-      `MYSQL_PASSWORD: examplepass`
-
-      `MYSQL_ROOT_PASSWORD: rootpass`
-
-    `volumes:`
-
-      `- db_data:/var/lib/mysql`
-
-`volumes:`
-
-  `wordpress_data:`
-
-  `db_data:`
-
-Met deze bestand te maken zeggen we welk soort docker we gaan hebben samen met een mysql database.
+Dit YAML-bestand specificeert de configuratie voor een Docker-container met WordPress en een MySQL-database.
 
 Waarmee we verder gaan in stap 2.
 
