@@ -90,7 +90,7 @@ Search Engine Visibility: Dit vink je alleen aan als je niet wilt dat zoekmachin
 
 5. Nadat de pagina is gepubliceerd, kun je deze bekijken door op de link **Pagina bekijken** te klikken die verschijnt bovenaan de pagina-editor.
 
-### stap 5: pagina toe aan het navigatiemenu
+### stap 5: pagina toevoegen aan het navigatiemenu
 
 1. In het WordPress-dashboard, ga naar **Weergave** en klik vervolgens op Menus.
 
