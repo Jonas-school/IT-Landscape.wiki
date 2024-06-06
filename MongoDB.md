@@ -58,7 +58,9 @@ In **advanced connection options** ga je naar **Authentication** en daar ga je j
 
 ![Schermafbeelding 2024-06-06 105900](https://github.com/Jonas-school/IT-Landscape/assets/160498334/a3675eae-fd5d-465b-a57d-4cffd940aacd)
 
-### stap 5
+### stap 5 Maken van nieuwe database
+
+
 
 
 
