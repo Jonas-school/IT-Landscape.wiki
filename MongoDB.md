@@ -45,10 +45,20 @@ In cmd ga je naar de directory waar je de **docker-compose.yml** hebt gemaakt da
 
 ### stap 4 inloggen in de MongoDB
 
-je open **MongoDBCompass**
+Je open **MongoDBCompass**.
 
+Je gaat **New Connection** zien staan.
 
+![Schermafbeelding 2024-06-06 105506](https://github.com/Jonas-school/IT-Landscape/assets/160498334/30dd81bc-b654-4ae9-9b57-b9d91bf41d87)
 
+Daar gaat normaal al automatisch je localhost met de gekozen poort ingevuld zijn.
+![Schermafbeelding 2024-06-06 105820](https://github.com/Jonas-school/IT-Landscape/assets/160498334/f2dea7b3-d92b-49cc-a4b3-83abd832f39d)
+
+In **advanced connection options** ga je naar **Authentication** en daar ga je je username en password die jij hebt gekozen intevullen en jij gaat ook nog in **Authentication Database** `Admin` moeten invullen.
+
+![Schermafbeelding 2024-06-06 105900](https://github.com/Jonas-school/IT-Landscape/assets/160498334/a3675eae-fd5d-465b-a57d-4cffd940aacd)
+
+### stap 5
 
 
 
