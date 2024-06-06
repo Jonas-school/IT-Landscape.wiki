@@ -1,6 +1,6 @@
 # Inleiding
 
-
+MongoDB is een NoSQL-database die flexibele, schaalbare en high-performance opslag biedt voor gestructureerde en ongestructureerde data. In plaats van rijen en kolommen zoals traditionele SQL-databases, organiseert MongoDB data in flexibele JSON-achtige documenten.
 
 ## het maken van MongoDB
 ### stap 1 download MongoDB Compass
