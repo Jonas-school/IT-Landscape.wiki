@@ -1,7 +1,8 @@
+# Inleiding
 
 
 
-
+## het maken van MongoDB
 ### stap 1 download MongoDB Compass
 
 download de EXE en run het dat is alles dat je moet hebben
