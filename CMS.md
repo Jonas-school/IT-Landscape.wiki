@@ -57,47 +57,58 @@ Waarmee we verder gaan in stap 2.
 
 Dit commando downloadt de nodige Docker-images (indien nog niet lokaal aanwezig) en start de containers voor zowel WordPress als MySQL in de achtergrond.
 
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/e0f6c402-6191-4ba6-b988-23868664aff0)
+
 Je kan checken of het bestaat met:
 `docker ps`
+
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/0200664c-1df5-42ef-8d6b-8e50ca90756a)
 
 of in Dockor desktop gaan kijken.
 
 ### stap 3 account maken
 
 1. In de webbrowser ga naar http://localhost:8000.
+ 
+2. Kies een taal dan klik **continue** in deze geval ga ik verder in het Engels.
 
-2. Kies een taal.
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/6d5c4136-d2d9-4f29-959b-9909ff6a2cb0)
 
 3. Voer sitegegevens 
 
 Site Title: De naam van je website.
+
 Username: De gebruikersnaam die je wilt gebruiken om in te loggen.
+
 Password: Een sterk wachtwoord voor je account.
+
 Your Email: Je e-mailadres.
+
 Search Engine Visibility: Dit vink je alleen aan als je niet wilt dat zoekmachines je site indexeren.
 
 4. Klik op "Install WordPress"
+
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/330c82f2-92e8-44fa-b70b-d0253a4d3936)
 
 ### stap 4 het maken van de cv
 
 1. Met de gegevens dat je hebt gebruikt ga je inloggen http://localhost:8000/wp-login.php. 
 
-2. Nieuwe pagina maken, aan de linker zijde ga naar **Pagina's** en klik op **Nieuwe pagina toevoegen**.
+2. Nieuwe pagina maken, aan de linker zijde ga naar **Pages** en klik op **Add New Page**.
 
-3. Geef de pagina een titel.
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/1f9506c0-34b6-4c3c-a3c0-48dc3aacbffd)
 
-4. Aan de rechterkant ga je **Publiceren** zien, klik er op om de pagina zichtbaar te maken op de website.
+3. Nu kan je jouw pagina maken zoals jij wenst.
 
-5. Nadat de pagina is gepubliceerd, kun je deze bekijken door op de link **Pagina bekijken** te klikken die verschijnt bovenaan de pagina-editor.
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/96f70198-ddbf-456f-bf7c-793a701cfb3d)
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/10c28c58-9a10-4de2-b597-84359d917bc5)
 
-### stap 5: pagina toevoegen aan het navigatiemenu
+4. Aan de rechterkant ga je **Publish** zien, klik er op om de pagina zichtbaar te maken op de website.
 
-1. In het WordPress-dashboard, ga naar **Weergave** en klik vervolgens op Menus.
+5. Als je naar de **main page** gaat dan kan je in de navbar boven de naar de cv zien.
 
-2. Geef je menu een naam dan klik op je de knop **Menu aanmaken**.
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/994588c3-4762-4ea9-b743-5bea0ed14110)
 
-3. In de linkerkolom onder **Pagina's** zie je een lijst met recente pagina's, waaronder de pagina die je zojuist hebt aangemaakt. Vink het vakje naast de pagina aan en klik op **Aan menu toevoegen**.
+6. als er op klikt dan kan nog boven aan de pagina **Edit Page** klikken.
 
-4. Onder **Menu-instellingen** zie je opties voor de menu locatie. Vink de optie **Hoofdmenu** aan om dit menu als het hoofdmenu van je site in te stellen. Klik op **Menu opslaan** om je wijzigingen op te slaan.
-
-5. Ga naar de homepage van je website http://localhost:8000. Je zou nu een navigatiemenu moeten zien met een link naar de pagina.
+![image](https://github.com/Jonas-school/IT-Landscape/assets/160498334/45c4a024-3a81-46a4-941e-8218d7cbf7dc)
